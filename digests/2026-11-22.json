@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-22",
+  "summary": "Today\u2019s AI landscape showcases rapid advances from academia to industry, with groundbreaking research papers, new model releases, and large\u2011scale engineering initiatives. Companies are deploying AI at unprecedented scale while open\u2011source ecosystems continue to explode in size.",
+  "highlights": [
+    {
+      "category": "Company Blog",
+      "source": "Netflix Tech Blog",
+      "title": "New Series: Creating Media with Machine Learning",
+      "url": "https://netflixtechblog.medium.com/new-series-creating-media-with-machine-learning-5067ac110bcd",
+      "insight": "Netflix is extending deep\u2011learning tools into virtual production, aiming to lower costs and accelerate creative workflows for TV shows and movies, signaling a shift toward AI\u2011driven content creation pipelines."
+    },
+    {
+      "category": "Company Blog",
+      "source": "DoorDash",
+      "title": "How we built our AI/ML Platform at DoorDash",
+      "url": "https://platocommunity.substack.com/p/19-how-we-built-our-aiml-platform",
+      "insight": "DoorDash details its architecture for scaling data and ML pipelines across millions of daily orders, highlighting lessons in reliability, feature store design, and continuous deployment that other high\u2011throughput services can adopt."
+    },
+    {
+      "category": "Industry News",
+      "source": "HPCwire",
+      "title": "Carnegie Mellon to Lead 3 DOE Genesis Mission AI Research Projects",
+      "url": "https://www.hpcwire.com/off-the-wire/carnegie-mellon-to-lead-3-doe-genesis-mission-ai-research-projects",
+      "insight": "CMU will helm three DOE\u2011funded AI initiatives focused on scientific discovery, positioning academia as a key driver of next\u2011generation AI for high\u2011performance computing and climate modeling."
+    },
+    {
+      "category": "Industry News",
+      "source": "Mint",
+      "title": "Google DeepMind is opening a Gemini\u2011powered AI lab in UK to \u2018discover new materials\u2019",
+      "url": "https://www.livemint.com/technology/tech-news/google-deepmind-is-opening-a-gemini-powered-ai-lab-in-uk-to-discover-new-materials-11765454998568.html",
+      "insight": "DeepMind\u2019s new automated lab will integrate the Gemini model suite with laboratory robotics, aiming to accelerate materials science breakthroughs and demonstrate end\u2011to\u2011end AI\u2011driven research pipelines."
+    },
+    {
+      "category": "Company Blog",
+      "source": "Anthropic (LinkedIn)",
+      "title": "Anthropic's 2026 Agentic Coding Trends Report",
+      "url": "https://www.linkedin.com/posts/productfaculty_breaking-anthropic-just-dropped-their-2026-activity-7426981397749252097-nq6a",
+      "insight": "The report outlines how agentic AI is reshaping software development, offering data\u2011driven guidance for companies seeking competitive advantage through autonomous coding assistants."
+    },
+    {
+      "category": "Model Release",
+      "source": "Meta AI",
+      "title": "Muse Image and Muse Video models",
+      "url": "https://ai.meta.com/research",
+      "insight": "Meta\u2019s Muse family introduces state\u2011of\u2011the\u2011art image and video generation models with built\u2011in safety conditioning, expanding the ecosystem for high\u2011fidelity, controllable media synthesis."
+    },
+    {
+      "category": "Model Release",
+      "source": "OpenAI",
+      "title": "OpenAI 2026 AI Roadmap: GPT\u20115, 5.2 & Open Models",
+      "url": "https://i10x.ai/news/openai-2026-ai-roadmap-gpt-5-models",
+      "insight": "OpenAI outlines its roadmap toward GPT\u20115 and incremental 5.2 releases, emphasizing open\u2011model licensing and new safety tooling that could reshape how enterprises adopt large language models."
+    },
+    {
+      "category": "Industry News",
+      "source": "Hugging Face Blog",
+      "title": "Three Million Models and Counting",
+      "url": "https://huggingface.co/blog/ivanfioravanti/three-million-models-and-counting",
+      "insight": "The Hugging Face Hub surpassed three million publicly shared models, reflecting explosive growth in open\u2011source AI and highlighting the need for better discovery, licensing, and sustainability practices."
+    },
+    {
+      "category": "Research Paper",
+      "source": "MIT CSAIL",
+      "title": "GPT\u20116 Astra modifies Qwen brain with 0.016% parameters, math scores soar",
+      "url": null,
+      "insight": "MIT researchers demonstrate that tiny, targeted weight adjustments can dramatically improve mathematical reasoning in large language models, opening a path to efficient model specialization."
+    },
+    {
+      "category": "Industry News",
+      "source": "Startup Fortune",
+      "title": "Uber burned its entire 2026 AI budget by April, then fixed it",
+      "url": "https://startupfortune.com/uber-burned-its-entire-2026-ai-budget-by-april-then-fixed-it",
+      "insight": "Uber\u2019s rapid AI spend highlights both the enthusiasm for agentic coding tools and the challenges of tracking ROI, prompting a shift toward disciplined budgeting and impact measurement."
+    },
+    {
+      "category": "Industry News",
+      "source": "KERSAI",
+      "title": "AI Breakthroughs in 2026: The Year of Agentic AI",
+      "url": "https://kersai.com/ai-breakthroughs-in-2026",
+      "insight": "KERSAI\u2019s overview identifies a trend toward specialized foundation models and world\u2011simulation systems, underscoring how agentic AI is becoming the dominant paradigm across sectors."
+    }
+  ]
+}
