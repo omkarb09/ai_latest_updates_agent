@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-29",
+  "summary": "The AI landscape this week was dominated by new interactive recommendation systems, open\u2011source model releases, and a flurry of engineering write\u2011ups on multi\u2011agent LLM infrastructure. Universities continued to push frontier research while industry players showcased how AI agents are being hardened for real\u2011world deployment.",
+  "highlights": [
+    {
+      "category": "Company Blog",
+      "source": "Netflix Tech Blog",
+      "title": "Democratizing Machine Learning at Netflix: Building the Model Lifecycle Graph",
+      "url": "https://netflixtechblog.com/democratizing-machine-learning-at-netflix-building-the-model-lifecycle-graph-5cc6d5828bb1",
+      "insight": "Netflix details an event\u2011driven knowledge\u2011graph that tracks model versions, data lineage, and deployment status, enabling faster experimentation and better cross\u2011team visibility in a massive streaming environment."
+    },
+    {
+      "category": "Company Blog",
+      "source": "Medium / Netflix",
+      "title": "Netflix launches AI Discover: How AI is changing what we watch in 2026",
+      "url": "https://medium.com/@nevadayorkie/netflix-launches-ai-discover-how-ai-is-changing-what-we-watch-in-2026-4bea195d22f8",
+      "insight": "The new AI Discover feature replaces static recommendation lists with an interactive LLM\u2011driven UI, allowing viewers to steer suggestions in real time and promising higher engagement through conversational browsing."
+    },
+    {
+      "category": "Company Blog",
+      "source": "DoorDash Engineering",
+      "title": "Building Ask DoorDash (Part 5): A Grounded Interface For Shopping Agents",
+      "url": null,
+      "insight": "DoorDash introduces a multi\u2011modal agent that grounds its responses in live inventory and pricing data, reducing hallucinations and improving order accuracy for its AI\u2011powered shopping assistant."
+    },
+    {
+      "category": "Company Blog",
+      "source": "DoorDash Engineering",
+      "title": "Automating Feature\u2011Flag Cleanup at Scale with a Multi\u2011Agent LLM System",
+      "url": null,
+      "insight": "The post explains how a team of specialized LLMs autonomously audits and retires stale feature flags, cutting operational debt and preventing accidental roll\u2011backs in a high\u2011traffic delivery platform."
+    },
+    {
+      "category": "Research Paper",
+      "source": "Carnegie Mellon University",
+      "title": "Electrotech Moneyball: A Framework to Rank Risk and Opportunity in Energy and AI Supply Chains",
+      "url": null,
+      "insight": "CMU researchers combine graph neural networks with economic modeling to score supply\u2011chain nodes, offering a data\u2011driven tool for investors and regulators to assess systemic risk in emerging AI\u2011enabled energy markets."
+    },
+    {
+      "category": "Research Paper",
+      "source": "Stanford AI Lab",
+      "title": "Speculative Self\u2011Distillation (SSD) \u2013 Pushing the Accuracy\u2011Efficiency\u2011Forgetting Frontier",
+      "url": null,
+      "insight": "Presented at NeurIPS 2026, SSD lets a model act as both teacher and student in a single rollout, achieving higher accuracy with fewer parameters and mitigating catastrophic forgetting during continual learning."
+    },
+    {
+      "category": "Model Release",
+      "source": "Google DeepMind",
+      "title": "Gemma 4 \u2013 Open\u2011Source Multimodal Model Supporting 140+ Languages",
+      "url": "https://deepmind.com/blog/gemma-4",
+      "insight": "Gemma\u202f4 expands the Gemma family with a 4\u2011billion\u2011parameter multimodal architecture that runs locally on consumer devices, democratizing advanced reasoning without cloud dependence."
+    },
+    {
+      "category": "Model Release",
+      "source": "Meta AI",
+      "title": "Muse Wonder \u2013 Frontier Model for Personal & Professional AI Agents",
+      "url": null,
+      "insight": "Muse Wonder introduces active memory and focus mechanisms that let the model retain user\u2011specific context across sessions, enabling more persistent and goal\u2011oriented digital assistants."
+    },
+    {
+      "category": "Industry News",
+      "source": "OpenAI",
+      "title": "Advancing Computer\u2011Use Agents for Healthcare Teams",
+      "url": null,
+      "insight": "OpenAI announces a suite of agents that can navigate electronic health\u2011record systems, schedule procedures, and draft clinical notes, aiming to reduce administrative burden for clinicians while maintaining HIPAA compliance."
+    },
+    {
+      "category": "Industry News",
+      "source": "Uber Engineering",
+      "title": "Securing AI Agents: Lessons From Real\u2011World Deployment",
+      "url": null,
+      "insight": "Uber shares hard\u2011earned security practices for deploying autonomous agents in production, covering sandboxing, real\u2011time monitoring, and rapid rollback strategies to mitigate unexpected behavior."
+    }
+  ]
+}
