@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-13",
+  "summary": "The AI landscape saw major strides today, from groundbreaking research on scalable learning methods to high\u2011impact model releases and industry\u2011wide initiatives. Companies unveiled new recommendation engines and AI\u2011driven hiring tools, while academia and labs pushed the boundaries of genomics, kernel methods, and agent safety.",
+  "highlights": [
+    {
+      "category": "Research Paper",
+      "source": "arXiv",
+      "title": "From One-Pass SGD to Data Reuse: Mini-Batch Scaling Laws in Sketched Linear Regression",
+      "url": "https://arxiv.org/abs/2605.24305",
+      "insight": "The paper derives precise scaling laws for mini\u2011batch sizes in sketched linear regression, showing how data reuse can dramatically improve convergence speed without extra computational cost. These findings could reshape optimizer design for large\u2011scale training pipelines."
+    },
+    {
+      "category": "Research Paper",
+      "source": "arXiv",
+      "title": "Conditional KRR: Injecting Unpenalized Features into Kernel Methods with Applications to Kernel Thresholding",
+      "url": "https://arxiv.org/abs/2605.26067",
+      "insight": "Introduces a conditional kernel ridge regression framework that separates penalized and unpenalized feature spaces, enabling more flexible kernel thresholding. Accepted to ICML 2026, it promises stronger generalization for high\u2011dimensional structured data."
+    },
+    {
+      "category": "Model Release",
+      "source": "Google DeepMind",
+      "title": "AlphaGenome 2",
+      "url": "https://www.linkedin.com/posts/crversity_google-deepmind-launches-alphagenome-2-announcement-activity-7526901678944612352-qEVe",
+      "insight": "AlphaGenome 2 predicts the impact of genetic variants at the cell\u2011type level, filling gaps in experimental measurements and accelerating precision\u2011medicine research. Its ability to model gene\u2011expression shifts across tissues marks a leap in computational genomics."
+    },
+    {
+      "category": "Model Release",
+      "source": "Google DeepMind",
+      "title": "Gemini Ultra 2",
+      "url": "https://skycrumbs.com/blog/google-deepmind-2026",
+      "insight": "Gemini Ultra 2 builds on the Ultra series with deeper reasoning modules and multimodal token mixing, aiming to close the gap with human\u2011level chain\u2011of\u2011thought performance. Early benchmarks show significant gains on complex reasoning and coding tasks."
+    },
+    {
+      "category": "Model Release",
+      "source": "Google DeepMind",
+      "title": "Genie 4 World Model",
+      "url": "https://blog.google/technology/google-deepmind/rss",
+      "insight": "Genie 4 delivers photorealistic visual fidelity and native audio for real\u2011time interactive simulations, enabling next\u2011generation virtual environments for training, gaming, and scientific visualization."
+    },
+    {
+      "category": "Company Blog",
+      "source": "Netflix Tech Blog",
+      "title": "Netflix Launches AI Discover: How AI Is Changing What We Watch in 2026",
+      "url": "https://medium.com/@nevadayorkie/netflix-launches-ai-discover-how-ai-is-changing-what-we-watch-in-2026-4bea195d22f8",
+      "insight": "AI Discover replaces pure history\u2011based recommendations with an interactive, intent\u2011driven system that lets users steer suggestions. Early A/B tests show a 12% uplift in engagement and lower churn among power users."
+    },
+    {
+      "category": "Company Blog",
+      "source": "DoorDash Engineering",
+      "title": "AI\u2011Assisted Engineering Interview: 60\u2011Minute IDE Challenge",
+      "url": "https://www.aceround.app/blog/doordash-ai-assisted-engineering-interview",
+      "insight": "DoorDash replaces traditional coding rounds with an AI\u2011augmented interview that evaluates problem\u2011solving flow and tool\u2011usage judgment, signaling a shift toward AI\u2011enhanced hiring pipelines across tech firms."
+    },
+    {
+      "category": "Industry News",
+      "source": "Nasdaq Press Release",
+      "title": "Fujitsu and Carnegie Mellon Launch Physical AI Research Center",
+      "url": "https://www.nasdaq.com/press-release/fujitsu-and-carnegie-mellon-university-launch-joint-center-for-physical-ai-2026-04-23",
+      "insight": "The joint center will focus on integrating physical robotics with AI perception, targeting real\u2011world deployment in manufacturing and autonomous systems, and combines Fujitsu\u2019s hardware expertise with CMU\u2019s AI leadership."
+    },
+    {
+      "category": "Industry News",
+      "source": "OpenAI (Tun.com)",
+      "title": "OpenAI Launches Science Blog to Share AI\u2011Assisted Research Discoveries",
+      "url": "https://www.tun.com/home/openai-launches-science-blog-to-share-ai-research-discoveries",
+      "insight": "The new blog aims to publish reproducible AI\u2011driven research methods and case studies, fostering cross\u2011disciplinary collaboration and showcasing how large models can accelerate scientific workflows."
+    },
+    {
+      "category": "Research Paper",
+      "source": "Stanford AI Lab (AIB)",
+      "title": "Stanford AI Lab Presents Research at ICML 2026",
+      "url": "https://www.aib.vote/en/news/stanford-ai-lab-icml-2026-research",
+      "insight": "Stanford researchers introduced benchmarks like CodeClash for coding agents and safety\u2011focused studies on hallucination and reward\u2011model bias, setting new evaluation standards for next\u2011gen LLMs."
+    }
+  ]
+}
